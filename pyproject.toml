@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bib_ia"
+version = "0.1.0"
+description = "Biblioteca de auxílio para treinamento e construção de modelos de IA"
+readme = "README.md"
+authors = [
+    {name="Carlos Henrick Cavalcante Gomes", email="h3nrick.c@gmail.com"}
+]
+requires-python = ">=3.8"
+
+dependencies = [
+    "numpy >= 1.20.0",
+    "tqdm>=4.60.0",
+    "torch>=2.0.0"
+
+]
+
+[project.urls]
+"Homepage" = "https://github.com/HenrickC/bib_ia.git" 
+
+[tool.setuptools]
+packages = ["bib_ia"]
+
